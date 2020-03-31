@@ -10,9 +10,6 @@ public class Spawner : MonoBehaviour
 
     private GameObject tempObstacle = null, tempToken = null;
 
-    void Start()
-    {
-    }
 
     public void Spawn()
     {
